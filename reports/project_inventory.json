@@ -1,0 +1,11 @@
+{
+  "project": "Global AI Usage & Adoption Analytics",
+  "source_archive": "data-download-csv(1).zip",
+  "csv_files": 24,
+  "source_rows": 354903,
+  "processed_rows": 354903,
+  "missing_cells": 746,
+  "duplicates_in_source": 0,
+  "monthly_data_range_per_release_readme": "July 2024 to September 2026",
+  "supplementary_wef_data_included": false
+}

@@ -1,0 +1,8 @@
+file_name,column,issue,count,action
+share_of_messages_by_age_group_country_month.csv,country,missing_values,120,Retained as missing; no imputation
+share_of_messages_by_country_quarter_rank.csv,country,missing_values,7,Retained as missing; no imputation
+share_of_messages_by_gender_country_month.csv,country,missing_values,46,Retained as missing; no imputation
+share_of_messages_by_topic_country_month.csv,country,missing_values,189,Retained as missing; no imputation
+share_of_messages_by_topic_work_related_country_month.csv,country,missing_values,231,Retained as missing; no imputation
+share_of_messages_by_work_related_ask_do_express_country_month.csv,country,missing_values,99,Retained as missing; no imputation
+share_of_messages_by_work_related_country_month.csv,country,missing_values,54,Retained as missing; no imputation
