@@ -26,7 +26,7 @@ The project focuses on analyzing AI agent adoption, industry-wise usage, major a
 | NumPy | Numerical operations |
 | Matplotlib | Data visualization |
 | SQL | Data querying and analysis |
-| Power BI | Interactive dashboard |
+| HTML| Interactive dashboard |
 | Excel / CSV | Dataset management |
 
 ## 📊 Project Workflow
@@ -119,7 +119,7 @@ AI-Agents-Usage-Analytics/
 │   └── analysis_queries.sql
 │
 ├── dashboard/
-│   └── ai_agents_dashboard.pbix
+│   └── ai_agents_dashboard.html
 │
 ├── images/
 │   └── dashboard_preview.png
